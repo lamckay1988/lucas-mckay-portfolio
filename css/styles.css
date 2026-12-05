@@ -1,0 +1,83 @@
+/* Lucas McKay portfolio - shared stylesheet. Mobile-first: base rules are the phone layout. */
+:root{--slate:#1f2a33;--copper:#b4622d;--copper-dark:#8f4a1d;--steel:#e9edf0;--ink:#1c1c1c;--white:#fff;--radius:6px}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;font-family:Barlow,Arial,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;font-size:1.0625rem}
+h1,h2,h3{font-family:"Barlow Condensed",Arial,sans-serif;line-height:1.1;color:var(--slate);font-weight:700}
+h1{font-size:2.6rem;margin:.2em 0 .3em}
+h2{font-size:1.8rem;margin:1.6em 0 .5em}
+h3{font-size:1.3rem;margin:.2em 0}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--copper-dark)}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:8px;z-index:10}
+.skip:focus{left:8px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--copper);outline-offset:3px}
+header.site{background:var(--slate);color:#fff;padding:14px 16px;border-bottom:6px solid var(--copper)}
+header.site p{margin:0;font-family:"Barlow Condensed",Arial,sans-serif;font-size:1.7rem;font-weight:700;letter-spacing:.02em}
+header.site span{display:block;font-family:Barlow,Arial,sans-serif;font-size:.95rem;font-weight:400;color:#c9d2d9}
+nav.main{background:var(--steel)}
+nav.main ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap}
+nav.main a{display:block;color:var(--slate);text-decoration:none;font-weight:600;padding:12px 16px}
+nav.main a:hover{background:#d5dce1}
+nav.main a[aria-current="page"]{box-shadow:inset 0 -4px 0 var(--copper)}
+main{max-width:1000px;margin:0 auto;padding:20px 16px 36px}
+.lead{font-size:1.25rem}
+.hero{display:grid;gap:24px;align-items:center;margin-top:8px}
+.hero img{border-radius:var(--radius);width:100%;max-width:380px}
+figure{margin:0}
+figcaption{font-size:.9rem;margin-top:6px;color:#444}
+.grid{display:grid;gap:20px}
+.card{border:2px solid var(--slate);border-radius:var(--radius);padding:16px;display:flex;flex-direction:column;background:#fff}
+.card img{border-radius:4px;margin-bottom:10px}
+.card .btn{margin-top:auto;align-self:flex-start}
+.btn{display:inline-block;background:var(--copper-dark);color:#fff;padding:10px 18px;border-radius:var(--radius);text-decoration:none;font-weight:700}
+.btn:hover{background:var(--slate)}
+.btn:visited{color:#fff}
+.draft{background:#fff4cc;border-left:6px solid #d4a017;padding:10px 14px;border-radius:4px;font-size:.95rem}
+.facts{display:grid;gap:14px}
+.facts div{background:var(--steel);border-radius:var(--radius);padding:14px 16px}
+.facts h3{margin:0 0 4px}
+.facts p{margin:0}
+.tags{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.tags li{background:var(--slate);color:#fff;padding:6px 14px;border-radius:999px;font-weight:600;font-size:.95rem}
+.job{border-left:5px solid var(--copper);padding-left:16px;margin-bottom:20px}
+.job h3{margin-bottom:0}
+.job .meta{margin:0 0 6px;color:#444;font-size:.95rem}
+.job ul{margin:6px 0 0;padding-left:1.2em}
+.ctaband{background:var(--steel);text-align:center;padding:26px 16px}
+.ctaband h2{margin:0 0 8px}
+footer.site{background:var(--slate);color:#fff;padding:20px 16px;text-align:center;font-size:.95rem}
+footer.site p{margin:0}
+form{display:grid;gap:14px;max-width:520px}
+label{font-weight:600;display:block;margin-bottom:4px}
+input,textarea{width:100%;padding:10px;font:inherit;border:2px solid #5d6a75;border-radius:var(--radius)}
+@media (min-width:768px){
+ header.site{padding:18px 32px}
+ .hero{grid-template-columns:1.3fr 1fr}
+ .grid.two{grid-template-columns:repeat(2,1fr)}
+ .grid.three{grid-template-columns:repeat(3,1fr)}
+ .facts{grid-template-columns:repeat(2,1fr)}
+ h1{font-size:3.4rem}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{nav.main,footer.site,.ctaband,.draft{display:none}}
+/* Assessment visuals */
+.assess{margin-bottom:28px}
+.mbti{list-style:none;padding:0;margin:12px 0;display:grid;grid-template-columns:repeat(2,1fr);gap:10px;max-width:560px}
+.mbti li{background:var(--slate);color:#fff;border-radius:var(--radius);padding:10px 12px;display:flex;align-items:center;gap:12px}
+.mbti strong{font-family:"Barlow Condensed",Arial,sans-serif;font-size:2.4rem;line-height:1;color:#f0b48a}
+.bars{margin:12px 0;max-width:620px}
+.bar{display:grid;grid-template-columns:130px 1fr;align-items:center;gap:10px;margin-bottom:8px}
+.bar span{font-weight:600}
+.track{background:var(--steel);border-radius:var(--radius);height:30px;overflow:hidden}
+.fill{background:var(--copper-dark);color:#fff;height:100%;display:flex;align-items:center;justify-content:flex-end;padding-right:10px;font-weight:700;border-radius:var(--radius)}
+.rank{list-style:none;padding:0;margin:12px 0;display:flex;flex-wrap:wrap;gap:10px;counter-reset:r}
+.rank li{counter-increment:r;background:var(--steel);border:2px solid var(--slate);border-radius:var(--radius);padding:8px 14px;font-weight:700;color:var(--slate)}
+.rank li::before{content:counter(r) ". ";color:var(--copper-dark)}
+.reflect{border-left:5px solid var(--copper);padding-left:14px;color:#333}
+@media (min-width:768px){.mbti{grid-template-columns:repeat(4,1fr)}}
+/* Work gallery */
+.gallery{display:grid;gap:18px;grid-template-columns:1fr}
+.gallery .card img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.gallery .card p{margin:4px 0 0;font-size:.95rem}
+@media (min-width:600px){.gallery{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:960px){.gallery{grid-template-columns:repeat(4,1fr)}}

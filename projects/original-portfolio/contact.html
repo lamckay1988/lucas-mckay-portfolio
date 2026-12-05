@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<!--
+Student Name: Lucas McKay
+File Name: contact.html
+Date: 09/20/2026
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="css/styles.css" type="text/css">
+        <link rel="icon" href="images/lucas-photo.jpg">
+                <link href="https://fonts.googleapis.com/css2?family=Oswald&amp;family=Roboto&amp;display=swap" rel="stylesheet">
+<title>Lucas McKay | Contact</title>
+</head>
+<body>
+        <header>
+        <figure>
+            <a href="index.html">
+                <img src="images/lucas-photo.jpg" alt="Portrait of Lucas McKay">
+            </a>
+            <figcaption>Aspiring Technology Professional and Web Developer</figcaption>
+        </figure>
+        <h1>Lucas McKay</h1>
+    </header>
+
+       <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Use the main element for the unique content of each webpage. -->
+        <main>
+        <div id="contact-content">
+            <h2>Contact</h2>
+            <p><a href="mailto:lucas.mckay.portfolio@example.com">Email Lucas McKay</a></p>
+            <address>Midlands Technical College, Airport Campus</address>
+            <iframe title="Map showing Midlands Technical College" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3309.577660905824!2d-81.11876192371192!3d33.9519891230164!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88f8bc4ce7296a49%3A0xb9e0d7a8aabc6f77!2sMidlands%20Technical%20College%20-%20Airport%20Campus!5e0!3m2!1sen!2sus!4v1789920138813!5m2!1sen!2sus" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+                <h2>Send a Message</h2>
+        <form action="mailto:lucas.mckay.portfolio@example.com" method="post">
+            <p>
+                <label for="name">Name</label><br>
+                <input type="text" id="name" name="name" required>
+            </p>
+            <p>
+                <label for="email">Email</label><br>
+                <input type="email" id="email" name="email" required>
+            </p>
+            <p>
+                <label for="topic">Topic</label><br>
+                <select id="topic" name="topic">
+                    <option>Class project</option>
+                    <option>Portfolio question</option>
+                    <option>Other</option>
+                </select>
+            </p>
+            <p>
+                <input type="checkbox" id="reply" name="reply">
+                <label for="reply">Please reply by email</label>
+            </p>
+            <p>
+                <label for="message">Message</label><br>
+                <textarea id="message" name="message" rows="4" cols="30"></textarea>
+            </p>
+            <p>
+                <input type="submit" value="Submit">
+            </p>
+        </form>
+    </main>
+
+      <footer>
+        <p>
+            <a href="mailto:lucas.mckay.portfolio@example.com">Email Lucas McKay</a><br>
+            &copy; 2026 Lucas McKay
+        </p>
+    <p><a href="../../portfolio.html">Back to my portfolio</a></p>
+    </footer>
+</body>
+</html>

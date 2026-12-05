@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<!--
+Student Name: Lucas McKay
+File Name: classes.html
+Date: 10/30/2026
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="css/styles.css">
+            <link rel="icon" href="images/group-of-students.jpg">
+            <link href="https://fonts.googleapis.com/css2?family=Oswald&family=Roboto&display=swap" rel="stylesheet">
+  <title>Student Clubs and Events | Classes</title>
+</head>
+<body>
+    <header>
+        <a href="index.html">
+            <img src="images/group-of-students.jpg" alt="Student Clubs and Events home">
+        </a>
+        <h1>Student Clubs and Events</h1>
+    </header>
+        <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+                        <li><a href="classes.html">Classes</a></li>
+        </ul>
+    </nav>
+
+    <!-- Use the main element for the unique content of each webpage. -->
+    <main>
+                <h2>Club Meeting Schedule</h2>
+        <table>
+            <caption>Weekly Student Club Meetings</caption>
+            <thead>
+                <tr>
+                    <th>Club</th>
+                    <th>Day</th>
+                    <th>Time</th>
+                    <th>Location</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Gaming Club</td>
+                    <td>Tuesday</td>
+                    <td>6:00 p.m.</td>
+                    <td>Student Center</td>
+                </tr>
+                <tr>
+                    <td>Outdoor Adventure Club</td>
+                    <td>Thursday</td>
+                    <td>4:00 p.m.</td>
+                    <td>Campus Lawn</td>
+                </tr>
+                <tr>
+                    <td>Volunteer Club</td>
+                    <td>Saturday</td>
+                    <td>10:00 a.m.</td>
+                    <td>Library</td>
+                </tr>
+            </tbody>
+        </table>
+        <h2>Join a Club</h2>
+        <form action="mailto:clubs@example.edu" method="post">
+            <p>
+                <label for="name">Name</label><br>
+                <input type="text" id="name" name="name" required>
+            </p>
+            <p>
+                <label for="email">Email</label><br>
+                <input type="email" id="email" name="email" required>
+            </p>
+            <p>
+                <label for="club">Club</label><br>
+                <select id="club" name="club">
+                    <option>Gaming Club</option>
+                    <option>Outdoor Adventure Club</option>
+                    <option>Volunteer Club</option>
+                </select>
+            </p>
+            <p>
+                <input type="checkbox" id="updates" name="updates">
+                <label for="updates">Send me club updates</label>
+            </p>
+            <p>
+                <label for="message">Message</label><br>
+                <textarea id="message" name="message" rows="4" cols="30"></textarea>
+            </p>
+            <p>
+                <input type="submit" value="Submit">
+            </p>
+        </form>
+    </main>
+
+    <footer>
+          <p>
+            <a href="mailto:clubs@example.edu">Email Student Activities</a><br>
+            &copy; 2026 Student Clubs and Events
+        </p>
+    <p><a href="../../portfolio.html">Back to my portfolio</a></p>
+    </footer>
+</body>
+</html>
